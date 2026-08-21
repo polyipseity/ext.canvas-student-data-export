@@ -1,6 +1,15 @@
+arrow
 beautifulsoup4
-requests
-jsonpickle
 canvasapi
+certifi
+chardet
+idna
+jsonpickle
 python-dateutil
+pytz
 PyYAML
+requests
+six
+soupsieve
+typing-extensions
+urllib3
